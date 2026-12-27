@@ -1,3 +1,3 @@
-this is my selenium learning
+This is my Selenium learning repository.
 <br>
-Author :Avinash kanade
+Author: Avinash Kanade
